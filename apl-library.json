@@ -1,0 +1,20 @@
+{
+  "name": "langchain_tests",
+  "package": "langchain-tests",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_tests — مكتبة langchain_tests للغة APL للغة APL",
+  "description": "مكتبة langchain_tests للغة APL. كلمات عربية للغة APL تلف حزمة langchain_tests.",
+  "entry": "langchain_tests_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-tests"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_tests"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_tests"
+}
